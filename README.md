@@ -1,6 +1,6 @@
 # pih
 
-Paste clipboard images into the current working directory as PNG files (`paste-<uuid>.png`).
+**p**ut **i**mage **h**ere. Paste clipboard images into the current working directory as PNG files (`paste-<uuid>.png`).
 
 macOS only. Built as a single zero-dependency Swift binary using AppKit, ImageIO, Accelerate, and zlib.
 

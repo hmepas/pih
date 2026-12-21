@@ -867,7 +867,7 @@ private func printUsage() {
     let usage = """
     Usage: pih [-1 | --once] [-h | --help]
 
-    Save clipboard images to the current working directory as PNG files.
+    Put image here: save clipboard images to the current working directory as PNG files.
       -1, --once   Save the current clipboard image once and exit
       -h, --help   Show this help message
     """
